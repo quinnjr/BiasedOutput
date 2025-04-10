@@ -1,0 +1,2 @@
+Prefix plugins/BiasedOutput/example/
+Plugin BiasedOutput inputfile parameters.txt outputfile output
